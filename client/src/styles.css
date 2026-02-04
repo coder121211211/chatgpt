@@ -1,0 +1,310 @@
+:root {
+  font-family: "Inter", system-ui, sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 300px 1fr 320px;
+  min-height: 100vh;
+  gap: 24px;
+  padding: 24px;
+}
+
+.sidebar,
+.chat,
+.profile {
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  gap: 20px;
+}
+
+.sidebar__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sidebar__title {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.sidebar__subtitle {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.sidebar__search input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.sidebar__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.thread {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 16px;
+  border: none;
+  background: #f8fafc;
+  text-align: left;
+  cursor: pointer;
+}
+
+.thread__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  background: #4f46e5;
+  color: #fff;
+  font-weight: 600;
+  display: grid;
+  place-items: center;
+}
+
+.thread__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.thread__name {
+  font-weight: 600;
+}
+
+.thread__message {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.thread__time {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  gap: 20px;
+}
+
+.chat__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat__title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.chat__status {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.chat__actions {
+  display: flex;
+  gap: 12px;
+}
+
+.chat__feed {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #f8fafc;
+  border-radius: 20px;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.message {
+  display: flex;
+}
+
+.message--mine {
+  justify-content: flex-end;
+}
+
+.message__bubble {
+  max-width: 60%;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: #e2e8f0;
+  display: grid;
+  gap: 6px;
+}
+
+.message--mine .message__bubble {
+  background: #4f46e5;
+  color: #fff;
+}
+
+.message__time {
+  font-size: 12px;
+  color: inherit;
+  opacity: 0.7;
+}
+
+.chat__composer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.chat__composer input {
+  flex: 1;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+  padding: 12px 16px;
+}
+
+.profile {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profile__card {
+  display: grid;
+  gap: 12px;
+  text-align: center;
+}
+
+.profile__avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 24px;
+  background: #0ea5e9;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  margin: 0 auto;
+}
+
+.profile__role {
+  color: #64748b;
+}
+
+.profile__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.profile__stat {
+  display: block;
+  font-weight: 700;
+}
+
+.profile__label {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.profile__section {
+  display: grid;
+  gap: 12px;
+}
+
+.profile__stories,
+.profile__media {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.story,
+.media {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 16px;
+  background: #e2e8f0;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+}
+
+.pill {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+  background: #4f46e5;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pill--outline {
+  background: transparent;
+  color: #4f46e5;
+  border: 1px solid #4f46e5;
+}
+
+.ghost {
+  border: none;
+  background: #f1f5f9;
+  color: #0f172a;
+  padding: 8px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+@media (max-width: 1200px) {
+  .app-shell {
+    grid-template-columns: 260px 1fr;
+  }
+
+  .profile {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    order: 2;
+  }
+}
